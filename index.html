@@ -10,14 +10,18 @@
   * { box-sizing:border-box; }
   body { margin:0; font-family:"Segoe UI", Arial, sans-serif; color:var(--texte); background:#fff; line-height:1.6; }
   a { color:var(--accent); }
-  header { background:var(--bleu); color:#fff; padding:64px 20px 56px; text-align:center; }
+  header { background:linear-gradient(90deg,#0e1e34 0%,#0e1e34 40%,rgba(14,30,52,0) 62%), url('images/hero.jpg') right center / auto 100% no-repeat, #0e1e34; color:#fff; padding:90px 6vw 80px; text-align:left; min-height:420px; }
+  header .contenu { max-width:620px; }
+  @media (max-width:800px) { header { background:linear-gradient(rgba(14,30,52,.82),rgba(14,30,52,.82)), url('images/hero.jpg') 75% center / cover no-repeat; text-align:center; padding:60px 20px; } header .contenu { max-width:none; } }
   header h1 { margin:0 0 6px; font-size:2.3em; }
   header .titre { font-size:1.2em; margin:0 0 4px; }
   header .lieu { color:#c9d6e3; margin:0 0 22px; }
   .liens a { display:inline-block; margin:4px 6px; padding:9px 18px; border:1px solid #fff; border-radius:6px; color:#fff; text-decoration:none; }
   .liens a:hover { background:#fff; color:var(--bleu); }
   nav { position:sticky; top:0; background:#fff; border-bottom:1px solid #e3e7ec; text-align:center; padding:10px; z-index:10; }
+  nav { white-space:nowrap; overflow-x:auto; }
   nav a { margin:0 12px; color:var(--bleu); text-decoration:none; font-weight:600; }
+  @media (max-width:600px) { nav a { margin:0 8px; font-size:.92em; } }
   main { max-width:1050px; margin:auto; padding:0 20px; }
   section { padding:48px 0 8px; }
   h2 { color:var(--bleu); border-bottom:3px solid var(--accent); display:inline-block; padding-bottom:4px; }
@@ -37,6 +41,7 @@
 <body>
 
 <header>
+ <div class="contenu">
   <h1>Yves Michaël Domche Koudjou</h1>
   <p class="titre">Technicien réseaux et systèmes · Cisco CCNA · Enseignant en informatique</p>
   <p class="lieu">Ottawa–Gatineau, Canada · Français et anglais</p>
@@ -45,6 +50,7 @@
     <a href="https://github.com/Domche-Michael" target="_blank" rel="noopener">GitHub</a>
     <a href="mailto:domchemichael@gmail.com">Courriel</a>
   </div>
+ </div>
 </header>
 
 <nav>
