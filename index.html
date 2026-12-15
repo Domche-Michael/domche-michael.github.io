@@ -1,245 +1,133 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio Michael</title>
-  <!-- Meta description pour le SEO -->
-  <meta name="description" content="Portfolio de Michael Domche, développeur web freelance spécialisé en HTML, CSS, JavaScript et React.">
-
-  <style>
-    /* -------------------
-       Styles généraux
-    ------------------- */
-    body { 
-      font-family: Arial, sans-serif; 
-      margin: 0; 
-      background: #f4f4f4; 
-      color: #333; 
-      line-height: 1.6;
-    }
-
-    a { 
-      text-decoration: none; 
-      color: inherit; 
-    }
-
-    /* -------------------
-       Header
-    ------------------- */
-    header { 
-      background: #2c3e50; 
-      color: #fff; 
-      padding: 60px 20px; 
-      text-align: center; 
-    }
-    header h1 { margin: 0; font-size: 2.5em; }
-    header p { font-size: 1.2em; }
-
-    /* -------------------
-       Sections principales
-    ------------------- */
-    main { max-width: 1200px; margin: auto; }
-
-    section { padding: 50px 20px; }
-
-    h2 { 
-      color: #2c3e50; 
-      margin-bottom: 30px; 
-      text-align: center; 
-    }
-
-    /* -------------------
-       Projets - grid
-    ------------------- */
-    .projects { 
-      display: grid; 
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
-      gap: 30px; 
-    }
-
-    .card { 
-      background: #fff; 
-      border-radius: 10px; 
-      overflow: hidden; 
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
-      transition: transform 0.3s, box-shadow 0.3s; 
-    }
-
-    .card:hover { 
-      transform: translateY(-5px); 
-      box-shadow: 0 8px 20px rgba(0,0,0,0.2); 
-    }
-
-    .card img { 
-      width: 100%; 
-      height: 200px; 
-      object-fit: cover; 
-    }
-
-    .card-content { padding: 20px; }
-    .card-content h3 { margin-top: 0; }
-    .card-content p { margin-bottom: 15px; }
-
-    /* -------------------
-       Boutons
-    ------------------- */
-    .btn { 
-      display: inline-block; 
-      padding: 10px 20px; 
-      background: #2980b9; 
-      color: #fff; 
-      border-radius: 5px; 
-      transition: background 0.3s, transform 0.3s; 
-    }
-
-    .btn:hover, .btn:focus { 
-      background: #1f6391; 
-      transform: scale(1.05); 
-      outline: none; 
-    }
-
-    /* -------------------
-       Footer
-    ------------------- */
-    footer { 
-      text-align: center; 
-      padding: 20px; 
-      background: #2c3e50; 
-      color: #fff; 
-    }
-
-    /* -------------------
-       Responsive
-    ------------------- */
-    @media (max-width: 600px) { 
-      .card img { height: 150px; } 
-      header { padding: 40px 10px; }
-    }
-
-    /* -------------------
-       Scroll-to-top button
-    ------------------- */
-    #scrollTopBtn {
-      display: none; 
-      position: fixed; 
-      bottom: 40px; 
-      right: 40px; 
-      z-index: 100; 
-      background: #2980b9; 
-      color: white; 
-      border: none; 
-      padding: 15px; 
-      border-radius: 50%; 
-      cursor: pointer; 
-      font-size: 18px;
-      transition: background 0.3s, transform 0.3s;
-    }
-    #scrollTopBtn:hover { 
-      background: #1f6391; 
-      transform: scale(1.1); 
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yves Michaël Domche Koudjou – Réseaux, systèmes et enseignement des TI</title>
+<meta name="description" content="Portfolio d'Yves Michaël Domche Koudjou : technicien réseaux et systèmes certifié Cisco CCNA et enseignant en informatique, Ottawa–Gatineau.">
+<style>
+  :root { --bleu:#16324f; --accent:#1f7a5a; --gris:#f4f6f8; --texte:#1d2430; --doux:#5b6675; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", Arial, sans-serif; color:var(--texte); background:#fff; line-height:1.6; }
+  a { color:var(--accent); }
+  header { background:var(--bleu); color:#fff; padding:64px 20px 56px; text-align:center; }
+  header h1 { margin:0 0 6px; font-size:2.3em; }
+  header .titre { font-size:1.2em; margin:0 0 4px; }
+  header .lieu { color:#c9d6e3; margin:0 0 22px; }
+  .liens a { display:inline-block; margin:4px 6px; padding:9px 18px; border:1px solid #fff; border-radius:6px; color:#fff; text-decoration:none; }
+  .liens a:hover { background:#fff; color:var(--bleu); }
+  nav { position:sticky; top:0; background:#fff; border-bottom:1px solid #e3e7ec; text-align:center; padding:10px; z-index:10; }
+  nav a { margin:0 12px; color:var(--bleu); text-decoration:none; font-weight:600; }
+  main { max-width:1050px; margin:auto; padding:0 20px; }
+  section { padding:48px 0 8px; }
+  h2 { color:var(--bleu); border-bottom:3px solid var(--accent); display:inline-block; padding-bottom:4px; }
+  .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:20px; }
+  .carte { background:var(--gris); border-radius:10px; padding:20px; border-left:4px solid var(--accent); }
+  .carte h3 { margin:0 0 6px; color:var(--bleu); }
+  .meta { color:var(--doux); font-size:.92em; margin:0 0 8px; }
+  .tags span { display:inline-block; background:#fff; border:1px solid #d5dbe2; border-radius:20px; padding:2px 10px; margin:3px 3px 0 0; font-size:.85em; }
+  .statut { font-size:.85em; color:var(--doux); font-style:italic; }
+  ul { padding-left:20px; }
+  .xp { margin-bottom:22px; }
+  .xp h3 { margin:0; color:var(--bleu); }
+  .en { background:var(--gris); border-radius:10px; padding:18px 22px; }
+  footer { text-align:center; color:var(--doux); padding:40px 20px; font-size:.9em; }
+</style>
 </head>
-
 <body>
 
-<!-- -------------------
-     Header
-------------------- -->
 <header>
-  <h1>Michael Domche</h1>
-  <p>Développeur web freelance | HTML, CSS, JavaScript, React</p>
+  <h1>Yves Michaël Domche Koudjou</h1>
+  <p class="titre">Technicien réseaux et systèmes · Cisco CCNA · Enseignant en informatique</p>
+  <p class="lieu">Ottawa–Gatineau, Canada · Français et anglais</p>
+  <div class="liens">
+    <a href="https://www.linkedin.com/in/yves-michael-domche-koudjou" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/Domche-Michael" target="_blank" rel="noopener">GitHub</a>
+    <a href="mailto:domchemichael@gmail.com">Courriel</a>
+  </div>
 </header>
 
+<nav>
+  <a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#experience">Expérience</a><a href="#formation">Formation</a><a href="#english">English</a>
+</nav>
+
 <main>
-  <!-- -------------------
-       À propos
-  ------------------- -->
-  <section id="about">
-    <h2>À propos de moi</h2>
-    <p>Je crée des sites web modernes et responsives pour aider les entreprises et particuliers à avoir une présence en ligne professionnelle. Je suis spécialisé en HTML, CSS, JavaScript et React. Passionné par le développement front-end et l’expérience utilisateur.</p>
+  <section id="apropos">
+    <h2>À propos</h2>
+    <p>Certifié <strong>Cisco CCNA</strong>, j'administre et je soutiens les laboratoires réseau de l'I.T.A.C. au Collège La Cité depuis septembre 2025, tout en terminant le programme <strong>Techniques des systèmes informatiques</strong> (fin : avril 2027). Enseignant depuis plus de dix ans, j'enseigne aujourd'hui <strong>Linux</strong> au Collège La Cité.</p>
+    <p>Je m'intéresse à l'administration des réseaux et des systèmes, à la cybersécurité et à l'enseignement collégial des TI. J'apprends en construisant : mon laboratoire personnel reproduit une infrastructure d'entreprise complète.</p>
   </section>
 
-  <!-- -------------------
-       Projets
-  ------------------- -->
-  <section id="projects">
+  <section id="competences">
+    <h2>Compétences</h2>
+    <div class="grille">
+      <div class="carte"><h3>Réseaux</h3><div class="tags"><span>Cisco IOS</span><span>VLAN / 802.1Q</span><span>STP</span><span>EtherChannel</span><span>Routage inter-VLAN</span><span>OSPF</span><span>HSRP</span><span>DHCP</span><span>NAT</span><span>ACL</span><span>Wi-Fi / WLC 9800</span></div></div>
+      <div class="carte"><h3>Sécurité</h3><div class="tags"><span>Port security</span><span>DHCP snooping</span><span>DAI</span><span>pfSense</span><span>Segmentation / DMZ</span><span>RADIUS (NPS)</span><span>Wazuh (SIEM)</span></div></div>
+      <div class="carte"><h3>Systèmes</h3><div class="tags"><span>Windows Server 2022</span><span>Active Directory</span><span>DNS</span><span>GPO</span><span>Microsoft 365 / Entra</span><span>Linux (Ubuntu, Debian)</span><span>Apache2</span></div></div>
+      <div class="carte"><h3>Virtualisation et stockage</h3><div class="tags"><span>Proxmox VE</span><span>VMware</span><span>Hyper-V</span><span>Dell R730 (iDRAC, RAID)</span><span>TrueNAS (iSCSI, NFS, SMB)</span></div></div>
+      <div class="carte"><h3>Automatisation</h3><div class="tags"><span>Python / Netmiko</span><span>Ansible</span><span>Bash</span><span>Git / GitHub</span></div></div>
+      <div class="carte"><h3>Enseignement</h3><div class="tags"><span>Conception de laboratoires</span><span>Évaluation</span><span>Brightspace</span><span>Packet Tracer</span><span>GNS3 / EVE-NG</span></div></div>
+    </div>
+  </section>
+
+  <section id="projets">
     <h2>Projets</h2>
-    <div class="projects">
-      <!-- Projet 1 -->
-      <div class="card">
-        <img src="https://via.placeholder.com/400x200.png?text=Projet+1" alt="Site vitrine pour entreprise locale">
-        <div class="card-content">
-          <h3>Site vitrine pour entreprise</h3>
-          <p>Création d’un site moderne et responsive pour une petite entreprise locale. Technologies : HTML5, CSS3, JavaScript. Optimisation SEO et performance.</p>
-          <a href="#" class="btn">Voir le projet</a>
-        </div>
+    <div class="grille">
+      <div class="carte">
+        <h3>Labos CCNA</h3>
+        <p class="meta">Cisco Packet Tracer · 12 thèmes</p>
+        <p>VLAN, STP, EtherChannel, DHCP, NAT, ACL, OSPF, EIGRP, HSRP, sans-fil et dépannage de services d'entreprise.</p>
+        <a href="https://github.com/Domche-Michael/CCNA-Labs-Portfolio" target="_blank" rel="noopener">Voir le dépôt →</a>
       </div>
-
-      <!-- Projet 2 -->
-      <div class="card">
-        <img src="https://via.placeholder.com/400x200.png?text=Projet+2" alt="Mini application React de gestion de tâches">
-        <div class="card-content">
-          <h3>Mini application React</h3>
-          <p>Application simple de gestion de tâches avec React et stockage local. Utilisation de composants fonctionnels et hooks pour la gestion de l’état.</p>
-          <a href="#" class="btn">Voir le projet</a>
-        </div>
+      <div class="carte">
+        <h3>Laboratoire d'infrastructure d'entreprise</h3>
+        <p class="meta">Proxmox VE sur Dell PowerEdge R730</p>
+        <p>Pare-feu pfSense, 8 VLAN (gestion, serveurs, clients, DMZ…), Windows Server 2022 (AD DS, DNS, NPS/RADIUS), supervision Wazuh, contrôleur sans-fil Cisco 9800-CL.</p>
+        <p class="statut">Documentation en cours de publication</p>
       </div>
-
-      <!-- Projet 3 -->
-      <div class="card">
-        <img src="https://via.placeholder.com/400x200.png?text=Projet+3" alt="Portfolio personnel de Michael Domche">
-        <div class="card-content">
-          <h3>Portfolio personnel</h3>
-          <p>Site présentant mes projets et compétences, avec design responsive et navigation fluide. Développé en HTML, CSS et JavaScript.</p>
-          <a href="#" class="btn">Voir le projet</a>
-        </div>
+      <div class="carte">
+        <h3>Automatisation réseau</h3>
+        <p class="meta">Python / Netmiko · Ansible · EVE-NG</p>
+        <p>Inventaire multi-équipements, sauvegardes de configuration et validation OSPF automatisées sur une topologie Cisco.</p>
+        <p class="statut">Documentation en cours de publication</p>
+      </div>
+      <div class="carte">
+        <h3>Stockage d'entreprise</h3>
+        <p class="meta">TrueNAS · Hyper-V</p>
+        <p>Cibles iSCSI pour Windows et Linux, partages NFS et SMB, dans un projet d'équipe au Collège La Cité.</p>
+        <p class="statut">Documentation en cours de publication</p>
       </div>
     </div>
   </section>
 
-  <!-- -------------------
-       Contact
-  ------------------- -->
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Vous pouvez me contacter par email : <a href="mailto:domchemichael@gmail.com">domchemichael@gmail.com</a></p>
-    <p>Ou visiter mon profil Fiverr : <a href="https://www.fiverr.com/domchemichael" target="_blank">Fiverr</a></p>
+  <section id="experience">
+    <h2>Expérience</h2>
+    <div class="xp"><h3>Enseignant de Linux</h3><p class="meta">Collège La Cité, Ottawa · septembre 2026 à aujourd'hui</p></div>
+    <div class="xp"><h3>Administration et soutien des laboratoires réseau</h3><p class="meta">I.T.A.C., Collège La Cité, Ottawa · septembre 2025 à aujourd'hui (bénévole, puis employé depuis mai 2026)</p>
+      <ul><li>Configuration et dépannage des commutateurs, routeurs et serveurs Cisco; mises à jour IOS.</li><li>Rétablissement de l'accès console aux équipements du laboratoire de cybersécurité.</li><li>Soutien aux enseignants et aux étudiants (LAN, TCP/IP, Wi-Fi), câblage et documentation.</li></ul></div>
+    <div class="xp"><h3>Propriétaire – vente, soutien et maintenance informatique</h3><p class="meta">Michael Store, Yaoundé · janvier 2023 à septembre 2025</p></div>
+    <div class="xp"><h3>Enseignant en informatique et responsable des salles informatiques</h3><p class="meta">Écoles secondaires, Cameroun · décembre 2015 à août 2025</p></div>
+  </section>
+
+  <section id="formation">
+    <h2>Formation et certifications</h2>
+    <ul>
+      <li><strong>Cisco Certified Network Associate (CCNA 200-301)</strong> – valide jusqu'en 2029 · CCNA Automation en préparation</li>
+      <li>Techniques des systèmes informatiques (coop) – Collège La Cité, en cours (2027)</li>
+      <li>Licence en informatique – Université de Ngaoundéré (évaluation IQAS : baccalauréat canadien de 3 ans en informatique)</li>
+      <li>DIPES I et II en informatique – École normale supérieure, Université de Yaoundé I</li>
+      <li>Membre de l'Ordre des enseignantes et des enseignants de l'Ontario</li>
+    </ul>
+  </section>
+
+  <section id="english">
+    <h2>In English</h2>
+    <div class="en">
+      <p>Cisco CCNA–certified network and systems technician and computer science educator based in Ottawa–Gatineau. Since September 2025, I have supported and administered the ITAC network labs at Collège La Cité, where I also teach Linux. Hands-on with Cisco networking, Windows Server and Active Directory, Linux, virtualization (Proxmox, VMware, Hyper-V), network security (pfSense, RADIUS, Wazuh) and automation (Python/Netmiko, Ansible).</p>
+    </div>
   </section>
 </main>
 
-<!-- -------------------
-     Footer
-------------------- -->
-<footer>
-  &copy; 2025 Michael Domche
-</footer>
-
-<!-- -------------------
-     Scroll to Top Button
-------------------- -->
-<button id="scrollTopBtn" title="Remonter en haut">↑</button>
-
-<script>
-  // -------------------
-  // Scroll-to-top button functionality
-  // -------------------
-  const scrollBtn = document.getElementById("scrollTopBtn");
-
-  window.onscroll = function() {
-    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
-      scrollBtn.style.display = "block";
-    } else {
-      scrollBtn.style.display = "none";
-    }
-  };
-
-  scrollBtn.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-</script>
-
+<footer>© 2026 Yves Michaël Domche Koudjou</footer>
 </body>
 </html>
-
