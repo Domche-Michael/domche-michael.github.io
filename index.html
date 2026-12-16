@@ -68,9 +68,9 @@
     <h2>Compétences</h2>
     <div class="grille">
       <div class="carte"><h3>Réseaux</h3><div class="tags"><span>Cisco IOS</span><span>VLAN / 802.1Q</span><span>STP</span><span>EtherChannel</span><span>Routage inter-VLAN</span><span>OSPF</span><span>HSRP</span><span>DHCP</span><span>NAT</span><span>ACL</span><span>Wi-Fi / WLC 9800</span></div></div>
-      <div class="carte"><h3>Sécurité</h3><div class="tags"><span>Port security</span><span>DHCP snooping</span><span>DAI</span><span>pfSense</span><span>Segmentation / DMZ</span><span>RADIUS (NPS)</span><span>Wazuh (SIEM)</span></div></div>
-      <div class="carte"><h3>Systèmes</h3><div class="tags"><span>Windows Server 2022</span><span>Active Directory</span><span>DNS</span><span>GPO</span><span>Microsoft 365 / Entra</span><span>Linux (Ubuntu, Debian)</span><span>Apache2</span></div></div>
-      <div class="carte"><h3>Virtualisation et stockage</h3><div class="tags"><span>Proxmox VE</span><span>VMware</span><span>Hyper-V</span><span>Dell R730 (iDRAC, RAID)</span><span>TrueNAS (iSCSI, NFS, SMB)</span></div></div>
+      <div class="carte"><h3>Sécurité</h3><div class="tags"><span>Port security</span><span>DHCP snooping</span><span>DAI</span><span>pfSense</span><span>Segmentation / DMZ</span><span>RADIUS (NPS)</span><span>Wazuh (SIEM)</span><span>iptables</span><span>Durcissement SSH</span><span>PAM</span><span>Tailscale / WireGuard</span></div></div>
+      <div class="carte"><h3>Systèmes</h3><div class="tags"><span>Windows Server 2022</span><span>Active Directory</span><span>DNS</span><span>GPO</span><span>Microsoft 365 / Entra</span><span>Linux (Ubuntu, Debian)</span><span>Apache2</span><span>BIND9</span><span>rsyslog</span><span>Bash / cron</span></div></div>
+      <div class="carte"><h3>Virtualisation et stockage</h3><div class="tags"><span>Proxmox VE</span><span>VMware</span><span>Hyper-V</span><span>Dell R730 (iDRAC, RAID)</span><span>TrueNAS (iSCSI, NFS, SMB)</span><span>RAID matériel (IBM ServeRAID)</span></div></div>
       <div class="carte"><h3>Automatisation</h3><div class="tags"><span>Python / Netmiko</span><span>Ansible</span><span>Bash</span><span>Git / GitHub</span></div></div>
       <div class="carte"><h3>Soutien technique</h3><div class="tags"><span>Diagnostic matériel</span><span>Réparation de 1er niveau</span><span>Remplacement de composants</span><span>Installation de systèmes</span><span>Maintenance du parc</span><span>Câblage</span></div></div>
       <div class="carte"><h3>Enseignement</h3><div class="tags"><span>Conception de laboratoires</span><span>Évaluation</span><span>Brightspace</span><span>Packet Tracer</span><span>GNS3 / EVE-NG</span></div></div>
@@ -101,8 +101,24 @@
       <div class="carte">
         <h3>Stockage d'entreprise</h3>
         <p class="meta">TrueNAS · Hyper-V</p>
-        <p>Cibles iSCSI pour Windows et Linux, partages NFS et SMB, dans un projet d'équipe au Collège La Cité.</p>
-        <p class="statut">Documentation en cours de publication</p>
+        <p>TrueNAS (ZFS RAIDZ1) sous Hyper-V : SAN iSCSI (zvols, accès restreint par IP) vers Windows Server 2025 et Ubuntu, NAS NFS et SMB avec ACL NFSv4.</p>
+        <a href="https://github.com/Domche-Michael/enterprise-storage" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </div>
+      <div class="carte">
+        <h3>Administration de serveurs Linux</h3>
+        <p class="meta">Debian · Ubuntu</p>
+        <p>SSH par clé, politique PAM, audit John the Ripper, scripts Bash et cron, rsyslog centralisé, pare-feu iptables, Apache2 (VirtualHost) et DNS BIND9.</p>
+        <a href="https://github.com/Domche-Michael/linux-server-administration" target="_blank" rel="noopener">Voir le dépôt →</a>
+      </div>
+      <div class="carte">
+        <h3>OSPF multizone</h3>
+        <p class="meta">EVE-NG · 10 routeurs, 4 commutateurs</p>
+        <p>Backbone redondant en area 0, zones Stub, Totally Stub et NSSA, coûts et bascule, résumé de routes, LSA type 7 vers type 5, diagnostic d'un Router ID en double.</p>
+      </div>
+      <div class="carte">
+        <h3>Wi-Fi d'entreprise</h3>
+        <p class="meta">Cisco Catalyst 9800-CL · Proxmox</p>
+        <p>Contrôleur sans-fil virtualisé, deux SSID en WPA2-PSK (AES) associés à des VLAN distincts, intégration des points d'accès et tests clients.</p>
       </div>
     </div>
   </section>
